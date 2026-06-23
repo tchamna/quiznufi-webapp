@@ -56,7 +56,7 @@
     "fastest-levenshtein": "^1.0.16",
     "find-cache-dir": "^4.0.0",
     "find-up": "^4.1.0",
-    "firebase": "^10.13.2",
+    "firebase": "^12.15.0",
     "firebase-admin": "^12.5.0",
     "flat": "^5.0.2",
     "function-bind": "^1.1.2",
